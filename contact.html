@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Praeventus Health</title>
+  <meta name="description" content="Get in touch with Praeventus Health about membership and concierge preventive care.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="logo.svg" alt="Praeventus Health logo" class="brand-mark">
+      <div class="brand-word">
+        <span class="brand-name">Praeventus</span>
+        <span class="brand-sub">Health</span>
+      </div>
+    </div>
+    <nav class="site-nav">
+      <a href="index.html">Home</a>
+      <a href="articles.html">Articles</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <h1>Contact</h1>
+      <p class="lede">
+        Membership inquiries are currently by referral and waiting list. If you'd
+        like to be considered, tell us a little about yourself and what you're
+        looking for.
+      </p>
+    </section>
+
+    <section class="panel">
+      <form class="contact-form" action="" method="post">
+        <!-- TODO: wire form to a backend / form service before launch -->
+        <label>
+          Name
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+        <label>
+          How did you hear about us?
+          <input type="text" name="source" autocomplete="off">
+        </label>
+        <label>
+          What are you looking for?
+          <textarea name="message" rows="5" placeholder="A sentence or two is plenty."></textarea>
+        </label>
+        <button type="submit" class="cta">Send inquiry</button>
+        <p class="form-note">
+          Please don't include detailed medical information in this form. We'll
+          discuss anything clinical privately, in a proper setting.
+        </p>
+      </form>
+    </section>
+
+    <section class="panel alt">
+      <h2>Other inquiries</h2>
+      <p>
+        Physicians interested in partnering, or organizations exploring collaboration:
+        <!-- TODO: inquiry email address once confirmed -->
+        reach us through the form above and mention it in your message.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Praeventus Health. Educational content only; not medical advice.</p>
+  </footer>
+</body>
+</html>
