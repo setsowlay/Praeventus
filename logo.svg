@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Praeventus Health logo">
+  <!-- Broken outer ring: open at lower-right -->
+  <path d="M100 14 A86 86 0 1 1 40 168"
+        fill="none" stroke="#1A3C6E" stroke-width="6" stroke-linecap="round"/>
+  <!-- DNA double helix -->
+  <path d="M72 138 C90 118 110 122 128 100 C110 82 90 86 72 66"
+        fill="none" stroke="#1A3C6E" stroke-width="6" stroke-linecap="round"/>
+  <path d="M128 138 C110 118 90 122 72 100 C90 82 110 86 128 66"
+        fill="none" stroke="#1A3C6E" stroke-width="6" stroke-linecap="round"/>
+  <!-- Rungs -->
+  <line x1="76" y1="76" x2="124" y2="90" stroke="#1A3C6E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <line x1="72" y1="100" x2="128" y2="100" stroke="#1A3C6E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <line x1="76" y1="124" x2="124" y2="110" stroke="#1A3C6E" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <!-- Emerging leaf -->
+  <path d="M100 62 C100 44 112 30 132 26 C134 46 122 60 104 63 Z"
+        fill="#6B4C9F"/>
+  <path d="M100 62 C100 52 106 42 116 36"
+        fill="none" stroke="#F5F5F0" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+</svg>
